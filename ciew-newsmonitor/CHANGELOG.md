@@ -1,3 +1,9 @@
+# v0.3 — 2026-12-08
+
+- Reading-first layout, compact inline counts, one search field, advanced filters and calendar/date range collapsed by default.
+- Default title list, summary toggle, source details; five existing period buttons retained. No data/schema change.
+- Preview only; production unchanged.
+
 # v0.2.1 - 2026-12-08
 - Remove Yesterday, This week, and Last month from quick period buttons. Keep date calculations and custom ranges unchanged.
 
