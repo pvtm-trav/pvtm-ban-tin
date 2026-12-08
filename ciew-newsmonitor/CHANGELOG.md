@@ -1,3 +1,6 @@
+# v0.2.1 - 2026-12-08
+- Remove Yesterday, This week, and Last month from quick period buttons. Keep date calculations and custom ranges unchanged.
+
 # PVTM News Monitor v0.2
 
 - Adds day/week/month/custom/all archive filters and a count calendar, using Vietnam time.

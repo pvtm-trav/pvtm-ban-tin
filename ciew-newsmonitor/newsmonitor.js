@@ -30,7 +30,7 @@
     const $=s=>section.querySelector(s), make=(tag,txt,cls)=>{const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;if(cls)el.className=cls;return el;};
     const button=(txt,fn)=>{const b=make('button',txt);b.type='button';b.addEventListener('click',fn);return b;};
     const opt=(el,value,label)=>{const o=make('option',label);o.value=value;el.append(o);};
-    const periods={today:'Hôm nay',yesterday:'Hôm qua',seven:'7 ngày gần nhất',week:'Tuần này',lastweek:'Tuần trước',month:'Tháng này',lastmonth:'Tháng trước',all:'Toàn bộ'};
+    const periods={today:'Hôm nay',seven:'7 ngày gần nhất',lastweek:'Tuần trước',month:'Tháng này',all:'Toàn bộ'};
     Object.entries(periods).forEach(([key,label])=>{const b=button(label,()=>{const r=range(key,today);Object.assign(state,{period:key,from:r[0],to:r[1],month:monthStart(r[1]),limit:14});render();});b.dataset.period=key;$('.nm-period').append(b);});
     opt($('[data-nm-group]'),'','Tất cả');Object.entries(groups).forEach(([k,v])=>opt($('[data-nm-group]'),k,v));
     opt($('[data-nm-market]'),'','Tất cả');[...new Set(rows.map(r=>r.market).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'vi')).forEach(m=>opt($('[data-nm-market]'),m,m));
